@@ -736,8 +736,8 @@ NA|lv|2026|2026-11-24|g|? Weihnachtsmarkt Tradition|
 #NA|ee|2027|NA|g|? Landkreises Hiiumaa|
 #NA|at|2027|NA|g|? 200. Todestag von Ludwig van Beethoven|
 #NA|de|2027|NA|g|? Hans-Dietrich Genscher|A,D,F,G,J
+#NA|sk|2027|NA|g|? 250 Jahre Ratio Educationis|
 
-#NA|sk|2027|NA|g|?? 250. Jahrestag der Ratio Educationis|
 #NA|bg|2027|NA|g|?? Die Bulgarische Rose|
 #NA|lt|2027|NA|g|?? Die Stadt Klaipéda|
 #NA|lt|2027|NA|g|?? 100 Jahre Komkordat zwischen Litauen und dem Heiligen Stuhl|
@@ -811,7 +811,7 @@ NA|lv|2026|2026-11-24|g|? Weihnachtsmarkt Tradition|
 #NA|de|2037|NA|g|?? Sachsen-Anhalt|A,D,F,G,J
 #NA|de|2038|NA|g|?? Thüringen|A,D,F,G,J
 
-# STAND Gedenkmünzen: 24. Novemober 2026 zwei.euro.com News
+# STAND Gedenkmünzen: 27. Novemober 2026 zwei.euro.com News
 
 #  _     _     ___   __   _      _     _     ____  ____  _    
 # | |_/ | | | | |_) ( (` | |\/| | | | | |\ |  / / | |_  | |\ |
