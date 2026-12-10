@@ -737,6 +737,7 @@ NA|lv|2026|2026-11-24|g|? Weihnachtsmarkt Tradition|
 #NA|ee|2027|NA|g|? Landkreises Hiiumaa|
 #NA|de|2027|NA|g|? Hans-Dietrich Genscher|A,D,F,G,J
 #NA|sk|2027|NA|g|? 250 Jahre Ratio Educationis|
+#NA|fr|2027|NA|g|? 25 Jahre Euro|
 
 #NA|bg|2027|NA|g|?? Die Bulgarische Rose|
 #NA|lt|2027|NA|g|?? Die Stadt Klaipéda|
@@ -746,7 +747,6 @@ NA|lv|2026|2026-11-24|g|? Weihnachtsmarkt Tradition|
 #NA|bg|2027|NA|g|?? 20 Jahre Bulgarien in der EU|
 #NA|sm|2027|NA|g|?? 300. Todestag von Isaac Newton|
 #NA|sm|2027|NA|g|?? San Marino - Land des Friedens|
-#NA|fr|2027|NA|g|?? 25 Jahre Euro|
 # ___   ___  ___   ___ 
 #  ) ) / / \  ) ) ( (_)
 # /_/_ \_\_/ /_/_ (_(_)
