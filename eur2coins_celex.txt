@@ -728,7 +728,7 @@ NA|lv|2026|2026-11-24|g|? Weihnachtsmarkt Tradition|
 #  ) ) / / \  ) )  / /
 # /_/_ \_\_/ /_/_ /_/ 
 ## 2027 ----
-#NA|at|2027|2026-12-02|g|? 200. Todestag von Ludwig van Beethoven|
+NA|at|2027|2026-12-02|g|? 200. Todestag von Ludwig van Beethoven|
 
 #NA|sk|2027|NA|g|? 50. Jahrestag der Charta 77|
 #NA|ee|2027|NA|g|? Veteranen der estnischen Verteidigungsstreitkräfte|
