@@ -40,7 +40,7 @@ document.onmouseup = document.onkeyup = document.onselectionchange = function() 
 # UI (USER INTERFACE) ----
 
 ui <- page_fluid(
-  includeCSS(path = "style_fwd.css"),
+  includeCSS(path = "style_modern.css"),
   tags$script(fkt_highlight),
   navset_pill(
     
