@@ -756,6 +756,8 @@ NA|at|2027|2026-12-02|g|? 200. Todestag von Ludwig van Beethoven|
 #NA|be|2027|NA|g|?? 20 Jahre Föderale Beteiligungs- und Investitionsgesellschaft (SFPIM)|
 #NA|be|2027|NA|g|?? 450. Geburtstag von Peter Paul Rubens|
 #NA|fr|2027|NA|g|?? Schloss Versailles|
+#NA|ee|2027|NA|g|?? 150. Geburtstag von Anton Hansen Tammsaare|
+#NA|ee|2027|NA|g|?? Landkreise Estlands - Ida-Virumaa|
 # ___   ___  ___   ___ 
 #  ) ) / / \  ) ) ( (_)
 # /_/_ \_\_/ /_/_ (_(_)
@@ -823,7 +825,7 @@ NA|at|2027|2026-12-02|g|? 200. Todestag von Ludwig van Beethoven|
 #NA|de|2037|NA|g|?? Sachsen-Anhalt|A,D,F,G,J
 #NA|de|2038|NA|g|?? Thüringen|A,D,F,G,J
 
-# STAND Gedenkmünzen: 18. Dezemober 2026 zwei.euro.com News
+# STAND Gedenkmünzen: 22. Dezemober 2026 zwei.euro.com News
 
 #  _     _     ___   __   _      _     _     ____  ____  _    
 # | |_/ | | | | |_) ( (` | |\/| | | | | |\ |  / / | |_  | |\ |
