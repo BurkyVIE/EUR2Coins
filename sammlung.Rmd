@@ -81,5 +81,5 @@ gt::gt(df, id = "coin_coll") |>
 ```
 
 <!-- Manuell ausführen mit:
-rmarkdown::render(input = "sammlung.Rmd", output_dir = getwd())
+rmarkdown::render(input = "sammlung.Rmd", output_dir = paste0(getwd(), "/Spec"))
 -->
